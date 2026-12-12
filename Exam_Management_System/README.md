@@ -34,11 +34,6 @@ python3 "admin gui/main.py"  # admin app (login gate)
 
 The `database/DB_and_Attempt/db/seed.py` script defines demo users. After seeding that database, sign in with username `student1` and password `pass123`. This seed login is a local demo account, not an email login. The separate admin GUI prompts you to create an initial administrator.
 
-## Screenshots
-
-- Login screen: [docs/login.png](docs/login.png)
-- Exam result: [docs/result.png](docs/result.png)
-
 ## Tests
 
 Run these from the `Exam_Management_System` project directory:
